@@ -1,5 +1,5 @@
 {
-  "name": "code-screenshot-mcp",
+  "name": "@iflow-mcp/code-screenshot-mcp",
   "version": "0.1.0",
   "author": "Moussaab Badla",
   "description": "MCP server for generating beautiful code screenshots directly from Claude",
